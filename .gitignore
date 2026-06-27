@@ -1,0 +1,19 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python & AI
+__pycache__/
+*.pyc
+venv/
+env/
+*.pt  # Bỏ qua các file model YOLO siêu nặng (yolov8n.pt, yolov8s.pt, best.pt)
+
+# Environment variables (Bảo mật)
+.env
+.env.local
+
+# OS generated files
+.DS_Store
+Thumbs.db

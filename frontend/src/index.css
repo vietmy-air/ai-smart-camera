@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #0f172a; /* Dark Mode by default */
+  color: #f8fafc;
+  font-family: 'Inter', sans-serif;
+}
